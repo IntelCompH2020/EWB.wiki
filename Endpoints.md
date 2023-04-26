@@ -27,13 +27,13 @@ These endpoints performs models-related operations, that is, those related with 
 | Query 	| Endpoint 	| Description 	| Returns 	| Ready? 	|
 |:---:	|---	|---	|---	|:---:	|
 | Q1 	| getThetasDocById 	| Get document-topic distribution of a selected<br>document in a corpus collection 	| ``{"thetas": thetas}`` 	| ✅ 	|
-| Q2 	| getCorpusMetadataFields 	| Get the name of the metadata fields available for<br>a specific corpus collection (not all corpus have<br>the same metadata available) 	| ``{"metadata_fields": meta_fields}`` 	|  	|
+| Q2 	| getCorpusMetadataFields 	| Get the name of the metadata fields available for<br>a specific corpus collection (not all corpus have<br>the same metadata available) 	| ``{"metadata_fields": meta_fields}`` 	| ✅ 	|
 | Q3 	| getNrDocsColl 	| Get number of documents in a collection 	| ``{"ndocs": ndocs}`` 	| ✅ 	|
 | Q4 	| getDocsWithThetasLargerThanThr 	| Get documents that have a proportion of a<br>certain topic larger than a threshold 	| ``[{"id": id1, "doctpc_{model_name}": doctpc1 }, {"id": id2, "doctpc_{model_name}": doctpc2}, ...]`` 	| ✅ 	|
-| Q5 	| getDocsWithHighSimWithDocByid 	| Retrieve documents that have a high semantic<br>relationship with a selected document 	| ``[{"id": id1, "score": score1 }, {"id": id2, "score": score2 }, ...]`` 	|  	|
-| Q6 	| getMetadataDocById 	| Get metadata of a selected document in a<br>corpus collection 	| ``{"metadata1": metadata1, "metadata2": metadata2, "metadata3": metadata3, ... }`` 	|  	|
-| Q7 	| getDocsWithString 	| Given a corpus collection, it retrieves the ids of<br>the documents whose title contains such a string 	| ``[{"id": id1}, {"id": id2}, ...]`` 	|  	|
-| Q8 	| getTopicsLabels 	| Get the label associated to each of the topics in<br>a given model 	| ``[{"id": id1, "tpc_labels": label1 }, {"id": id2, "tpc_labels": label2}, ...]`` 	|  	|
+| Q5 	| getDocsWithHighSimWithDocByid 	| Retrieve documents that have a high semantic<br>relationship with a selected document 	| ``[{"id": id1, "score": score1 }, {"id": id2, "score": score2 }, ...]`` 	| ❌ 	|
+| Q6 	| getMetadataDocById 	| Get metadata of a selected document in a<br>corpus collection 	| ``{"metadata1": metadata1, "metadata2": metadata2, "metadata3": metadata3, ... }`` 	| ✅ 	|
+| Q7 	| getDocsWithString 	| Given a corpus collection, it retrieves the ids of<br>the documents whose title contains such a string 	| ``[{"id": id1}, {"id": id2}, ...]`` 	| ✅ 	|
+| Q8 	| getTopicsLabels 	| Get the label associated to each of the topics in<br>a given model 	| ``[{"id": id1, "tpc_labels": label1 }, {"id": id2, "tpc_labels": label2}, ...]`` 	| ✅ 	|
 | Q9 	| getTopicTopDocs 	| Get the top documents for a given topic in a model<br>collection 	|  	|  	|
 | Q10 	| getModelInfo 	| Get the information (chemical description, label, <br>statistics, top docs, etc.) associated to each<br>topic in a model collection 	|  	|  	|
 | Q11 	| getMostCorrelatedTopics 	| Get the most correlated topics to a given one<br>in a selected model 	|  	|  	|
