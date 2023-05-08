@@ -30,7 +30,7 @@ These endpoints performs models-related operations, that is, those related with 
 | Q2 	| getCorpusMetadataFields 	| Get the name of the metadata fields available for<br>a specific corpus collection (not all corpus have<br>the same metadata available) 	| ``{"metadata_fields": meta_fields}`` 	| ✅ 	|
 | Q3 	| getNrDocsColl 	| Get number of documents in a collection 	| ``{"ndocs": ndocs}`` 	| ✅ 	|
 | Q4 	| getDocsWithThetasLargerThanThr 	| Get documents that have a proportion of a<br>certain topic larger than a threshold 	| ``[{"id": id1, "doctpc_{model_name}": doctpc1 }, {"id": id2, "doctpc_{model_name}": doctpc2}, ...]`` 	| ✅ 	|
-| Q5 	| getDocsWithHighSimWithDocByid 	| Retrieve documents that have a high semantic<br>relationship with a selected document 	| ``[{"id": id1, "score": score1 }, {"id": id2, "score": score2 }, ...]`` 	| ❌ 	|
+| Q5 	| getDocsWithHighSimWithDocByid 	| Retrieve documents that have a high semantic<br>relationship with a selected document 	| ``[{"id": id1, "score": score1 }, {"id": id2, "score": score2 }, ...]`` 	| ✅ 	|
 | Q6 	| getMetadataDocById 	| Get metadata of a selected document in a<br>corpus collection 	| ``{"metadata1": metadata1, "metadata2": metadata2, "metadata3": metadata3, ... }`` 	| ✅ 	|
 | Q7 	| getDocsWithString 	| Given a corpus collection, it retrieves the ids of<br>the documents whose title contains such a string 	| ``[{"id": id1}, {"id": id2}, ...]`` 	| ✅ 	|
 | Q8 	| getTopicsLabels 	| Get the label associated to each of the topics in<br>a given model 	| ``[{"id": id1, "tpc_labels": label1 }, {"id": id2, "tpc_labels": label2}, ...]`` 	| ✅ 	|
