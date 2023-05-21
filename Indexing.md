@@ -47,7 +47,7 @@ To index a model (e.g., a model named ``"Mallet-10"``), follow the steps illustr
 
 ![Model indexing example](https://github.com/IntelCompH2020/EWB/blob/main/static/Images/index_model.png)
 
-This process creates a model collection named ``"mallet-10"`` in Solr. The collection includes all the metadata available in the model's ``"TMmodel"`` folder, such as word distribution, size, entropy, coherence, number of active documents, chemical description, labels, vocabulary, and coordinates in a 2D-space for each topic in the model.
+This process creates a model collection named ``"mallet-10"`` in Solr. The collection includes all the metadata available in the model's ``"TMmodel"`` folder, namely word distribution, size, entropy, coherence, number of active documents, chemical description, labels, vocabulary, and coordinates in a 2D-space for each topic in the model.
 
 Additionally, the corpus collection associated with the model is modified by adding two fields to each document that has a topical representation for that model:
 
