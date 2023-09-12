@@ -1,6 +1,6 @@
 The Classification Service relies on the [``clf-inference-intelcomp``](https://pypi.org/project/clf-inference-intelcomp/) library, that allows to classify texts based on a given hierarchy of language models, so for more details referred to the official documentation.
 
-# ENPOINTS
+# Endpoints
 
 | **Endpoint**                          | **Description**                                                                                     |
 |---------------------------------------|-----------------------------------------------------------------------------------------------------|
