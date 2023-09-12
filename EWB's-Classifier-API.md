@@ -10,12 +10,15 @@ The Classification Service relies on the [``clf-inference-intelcomp``](https://p
 | /classification/list_models           | Lists the models to be used for each taxonomy, with a different indentation for each of its levels. |
 | /classification/list_classes          | Lists the possible outputs of all classifiers by mapping class codes to their corresponding names.  |
 
-# Examples of classification (one per each available taxonomy)
-* Classification according to FOS
+## Examples of classification (one per each available taxonomy)
+* **Classification according to FOS**
+
 ![example_clas1](https://github.com/IntelCompH2020/EWB/blob/development/static/Images/clas_example1.png)
 
-* Classification according to IPC
+* **Classification according to IPC**
+
 ![example_clas2](https://github.com/IntelCompH2020/EWB/blob/development/static/Images/clas_example2.png)
 
-* Classification according to NACE2
+* **Classification according to NACE2**
+
 ![example_clas3](https://github.com/IntelCompH2020/EWB/blob/development/static/Images/clas_example3.png)
