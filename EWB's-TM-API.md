@@ -3,33 +3,9 @@
 To ensure that the Evaluation Workbench's frontend displays relevant information, we need to index a logical corpus and one or more topic models associated with that corpus, under the condition that both of the latter have been created using the Interactive Model Trainer.
 
 ## Corpus Indexing
-To index a corpus into the Evaluation Workbench (EWB), we require the presence of the logical corpus and the raw corpus in the mounted volume ``"/data/source"`` of the ``"ewb-restapi"`` service.
+To index a corpus into the Evaluation Workbench (EWB), we require the presence of the raw corpus in the mounted volume ``"/data/source"`` of the ``"ewb-restapi"`` service.
 
-The logical corpus is represented by a JSON file, following the specifications provided for the Interactive Model Trainer. For example, in the case of the CORDIS dataset, the logical corpus would be structured as follows:
-
-```json
-{
-    "name": "Cordis",
-    "description": "TM training dataset of Cordis",
-    "valid_for": "TM",
-    "visibility": "private",
-    "Dtsets": [
-      {
-        "parquet": "/data/source/CORDIS.parquet",
-        "source": "CORDIS",
-        "idfld": "id",
-        "lemmasfld": [
-          "title",
-          "lemmas"
-        ],
-        "filter": ""
-      }
-    ],
-    "creation_date": "2022-07-30 06:03:13.155952"
-  }
-```
-
-Then, to index the Cordis logical corpus, named ``"Cordis.json"`` we do as depicted in the following image:
+Then, to index the Cordis corpus, named ``"Cordis.parquet"`` we do as depicted in the following image:
 
 ![Logical corpus indexing example](https://github.com/IntelCompH2020/EWB/blob/main/static/Images/index_corpus.png)
 
